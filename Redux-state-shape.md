@@ -1,4 +1,4 @@
-Welcome to the AirBnB wiki!
+
 ```js
 store = {
   session: {},
