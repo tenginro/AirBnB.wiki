@@ -26,18 +26,6 @@ store = {
         ReviewImages: [imagesData],
       },
     },
-    user: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
-        Spot: {
-          spotData,
-        },
-        ReviewImages: [imagesData],
-      },
-    },
   },
 };
 ```
